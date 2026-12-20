@@ -1,0 +1,36 @@
+{
+  "appName": "Duetto",
+  "tagline": "Real people. Instant voice, video & live chat.",
+  "accentColor": "#6366F1",
+  "accentSecondary": "#22D3EE",
+  "themePreset": "midnight",
+  "maintenanceMode": false,
+  "maintenanceMessage": "Duetto is undergoing brief maintenance. Please check back in a few minutes.",
+  "queueFallbackSeconds": 6,
+  "maxMessagesPer10s": 12,
+  "maxMessageLength": 500,
+  "bannedWords": [
+    "spamlink",
+    "scam",
+    "free-crypto"
+  ],
+  "defaultTags": [
+    "Music",
+    "Gaming",
+    "Coding",
+    "Movies",
+    "Late Night Talk",
+    "Study",
+    "Casual"
+  ],
+  "featureFlags": {
+    "videoModeEnabled": true,
+    "audioModeEnabled": true,
+    "guestModeEnabled": true,
+    "customTagsEnabled": true,
+    "chatEnabled": true,
+    "proGatingEnabled": false,
+    "proTagFiltering": false,
+    "proAdFreeBadge": false
+  }
+}
